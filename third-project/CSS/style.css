@@ -1,0 +1,41 @@
+body {
+	font-family: Arial, sans-serif;
+}
+.form {
+	border: 2px solid black;
+	min-height: 300px;
+	width: 300px;
+	border-radius: 8px;
+	display: flex;
+	display: block;
+	justify-content: left;
+	padding: 10px 10px 10px 5px;
+}
+.form-group {
+	border: 0px;
+}
+
+.label {
+	display: flex;
+	display: block;
+	font-weight: normal;
+	margin-bottom: 8px;
+}
+textarea {
+	width: 100%;
+	min-height: 120px;
+	max-height: 360px;
+	max-width: 200px;
+	min-width: 200px;
+	padding: 12px 14px;
+	box-sizing: border-box;
+}
+
+.button {
+	cursor: pointer;
+	padding: 5px 5px 5px 5px;
+	margin-left: 10px;
+}
+.checkbox {
+	cursor: pointer;
+}
